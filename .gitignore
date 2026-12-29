@@ -1,0 +1,42 @@
+# =========================
+# macOS
+# =========================
+.DS_Store
+
+# =========================
+# IDE
+# =========================
+.vscode/
+.idea/
+*.iml
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Environment
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Temporary files
+# =========================
+*.tmp
+*.temp
+
+# =========================
+# Build
+# =========================
+build/
+dist/
+out/
+
+
+# Environment-specific files may contain local or production secrets.
+application-local.yml
+application-prod.yml
+application-secret.yml
